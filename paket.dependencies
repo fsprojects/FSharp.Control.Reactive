@@ -1,21 +1,19 @@
-version 8.1.0
-source http://api.nuget.org/v3/index.json
+version 12.0.1
+source https://api.nuget.org/v3/index.json
 redirects: on
 storage: none
 framework: auto-detect
 
 nuget fparsec
 nuget FSharp.Core >= 4.7.2
-nuget System.Reactive >= 5.0
-nuget Microsoft.Reactive.Testing >= 5.0
+nuget System.Reactive >= 7.0
+nuget Microsoft.Reactive.Testing >= 7.0
 nuget Microsoft.NET.Test.Sdk
 nuget NUnit < 4
-nuget NUnit.Runners
 nuget NUnit3TestAdapter
 nuget FsCheck
 nuget Unquote
 nuget GitVersion.MsBuild copy_local:true
-nuget Microsoft.SourceLink.GitHub copy_local: true
 
 // [ FAKE GROUP ]
 group Build

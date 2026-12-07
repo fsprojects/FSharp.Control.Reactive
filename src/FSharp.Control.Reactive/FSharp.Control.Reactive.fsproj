@@ -1,16 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-     <TargetFrameworks>net472;netstandard2.0;net6.0</TargetFrameworks>
+     <TargetFrameworks>net472;netstandard2.0;net10.0</TargetFrameworks>
      <Version>$(Version)</Version>
+     <IsTrimmable Condition="$([MSBuild]::IsTargetFrameworkCompatible('$(TargetFramework)', 'net6.0'))">true</IsTrimmable>
   </PropertyGroup>
-  <Target Name="ConfigureTrimming" BeforeTargets="PrepareForILLink">
-    <ItemGroup>
-      <ManagedAssemblyToLink Condition="'%(Filename)' == 'FSharp.Control.Reactive'">
-        <TrimMode>link</TrimMode>
-        <IsTrimmable>true</IsTrimmable>
-      </ManagedAssemblyToLink>
-    </ItemGroup>
-  </Target>
   <ItemGroup>
     <None Include="paket.references" />
     <Compile Include="Disposable.fs" />
