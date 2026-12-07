@@ -1,3 +1,10 @@
+### New in 7.0.0 - (Unreleased)
+
+- Updated `System.Reactive` and `Microsoft.Reactive.Testing` minimum version to `>= 7.0`
+- Dropped out-of-support `net6.0` target framework
+- Updated target frameworks to `net472;netstandard2.0;net10.0` (`FSharp.Control.Reactive`) and `netstandard2.0;net10.0` (`FSharp.Control.Reactive.Testing`)
+- Updated build tooling to .NET 10 SDK and Paket 12
+
 ### New in 6.1.1 - (Released 2025/3/16)
 
 - Fixed permission in NuGet to allow publishing FSharp.Control.Reactive.Testing
