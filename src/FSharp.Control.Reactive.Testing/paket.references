@@ -5,4 +5,3 @@ FsCheck
 fparsec
 Unquote
 GitVersion.MSBuild
-Microsoft.SourceLink.GitHub

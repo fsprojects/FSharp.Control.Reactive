@@ -3,5 +3,4 @@ FsCheck
 Microsoft.NET.Test.Sdk
 Microsoft.Reactive.Testing
 NUnit
-NUnit.Runners
 NUnit3TestAdapter
